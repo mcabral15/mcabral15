@@ -2,7 +2,7 @@
 
 ## Sobre mim
 
-Sou estudante de Análise e Desenvolvimento de Sistemas na USCS, com conclusão prevista para 2027. Trabalho como assistente de controle de estoque e quero seguir na área de dados, com foco em banco de dados, BI e supply chain.
+Sou estudante de Análise e Desenvolvimento de Sistemas na USCS, com conclusão prevista para 2027. Trabalho no estoque de uma boutique da Nespresso (Grupo Nestlé), onde comecei como Jovem Aprendiz, e quero seguir na área de dados, com foco em banco de dados, BI e supply chain.
 
 No dia a dia lido com movimentação de mercadorias, inventário e conferência entre o físico e o sistema. Uso este GitHub para guardar projetos de estudo que partem desses problemas.
 
@@ -15,7 +15,7 @@ Estou em busca de vagas de estágio ou júnior em Dados, Banco de Dados, BI ou S
 | Banco de dados | SQL, MySQL |
 | Planilhas e análise | Excel |
 | Versionamento | Git, GitHub |
-| Desenvolvimento web | HTML, CSS, JavaScript |
+| Programação | Python (iniciante), HTML, CSS, JavaScript |
 | Em desenvolvimento | Power BI |
 
 ## Projetos
@@ -23,6 +23,7 @@ Estou em busca de vagas de estágio ou júnior em Dados, Banco de Dados, BI ou S
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
 | [controle-estoque-sql](https://github.com/mcabral15/controle-estoque-sql) | Controle de estoque de uma loja fictícia com saldo calculado pelas movimentações. Consultas de reposição, perdas e divergência de inventário, indicadores de curva ABC, giro, cobertura e ponto de pedido, e painel em Excel. | MySQL, SQL, Excel |
+| [gestao-estoque-python](https://github.com/mcabral15/gestao-estoque-python) | Sistema de terminal para o estoque de uma cafeteria fictícia. Registra entradas, vendas, trocas, perdas e degustações, recusa o que quebra as regras (saldo negativo, perda sem motivo) e aponta divergências do inventário. Com testes automáticos. | Python, MySQL |
 | [cronosart-banco-de-dados](https://github.com/mcabral15/cronosart-banco-de-dados) | Projeto em grupo da faculdade (USCS), na disciplina de Análise e Modelagem de Banco de Dados. Banco do CronosArt, sistema de produção para ateliês de artesanato, com perfis de acesso, triggers de validação e auditoria e transações com SAVEPOINT. Minha parte foi o controle de acesso. | MySQL, SQL |
 
 ## Contato
