@@ -23,8 +23,7 @@ Estou em busca de vagas de estágio ou júnior em Dados, Banco de Dados, BI ou S
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
 | [controle-estoque-sql](https://github.com/mcabral15/controle-estoque-sql) | Controle de estoque de uma loja fictícia com saldo calculado pelas movimentações. Consultas de reposição, perdas, divergência de inventário, possível inversão de produtos e produtos parados. | MySQL, SQL |
-| [equilibra](https://github.com/mcabral15/equilibra) | Aplicação web de controle financeiro pessoal feita no projeto de extensão da faculdade: receitas, gastos, investimentos e perfil, com os dados guardados no navegador. | HTML, CSS, JavaScript |
-| [dashboard-financeiro](https://github.com/mcabral15/dashboard-financeiro) | Painel para acompanhar faturamento, despesas e lucro de uma loja, com gráficos e dados salvos no navegador. | HTML, CSS, JavaScript |
+| [cronosart-banco-de-dados](https://github.com/mcabral15/cronosart-banco-de-dados) | Projeto em grupo da faculdade (USCS), na disciplina de Análise e Modelagem de Banco de Dados. Banco do CronosArt, sistema de produção para ateliês de artesanato, com perfis de acesso, triggers de validação e auditoria e transações com SAVEPOINT. Minha parte foi o controle de acesso. | MySQL, SQL |
 
 ## Contato
 
