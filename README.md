@@ -6,17 +6,16 @@ Sou estudante de Análise e Desenvolvimento de Sistemas na USCS, com conclusão 
 
 No dia a dia lido com movimentação de mercadorias, inventário e conferência entre o físico e o sistema. Uso este GitHub para guardar projetos de estudo que partem desses problemas.
 
-Estou em busca de vagas de estágio ou júnior em Dados, Banco de Dados, BI ou Supply Chain.
+Estou em busca de vaga júnior como Analista de Dados ou Analista de Supply Chain.
 
 ## Tecnologias
 
 | Uso | Ferramentas |
 |---|---|
 | Banco de dados | SQL, MySQL |
-| Planilhas e análise | Excel |
+| Planilhas e análise | Excel, Power BI |
 | Versionamento | Git, GitHub |
 | Programação | Python (iniciante), HTML, CSS, JavaScript |
-| Em desenvolvimento | Power BI |
 
 ## Projetos
 
