@@ -1,21 +1,28 @@
-# Miguel Cabral Francelino
+<img src="assets/banner.svg" alt="Miguel Cabral Francelino - Dados, Banco de Dados, BI e Supply Chain" width="100%">
 
-Estudante de Análise e Desenvolvimento de Sistemas na USCS, com conclusão prevista para 2027. Trabalho como assistente de controle de estoque e quero seguir na área de dados, com foco em banco de dados, BI e supply chain.
+## Sobre mim
 
-Uso este GitHub para guardar projetos de estudo ligados ao que vejo no trabalho: estoque, movimentações, inventário e conferência de dados.
+Sou estudante de Análise e Desenvolvimento de Sistemas na USCS, com conclusão prevista para 2027. Trabalho como assistente de controle de estoque e quero seguir na área de dados, com foco em banco de dados, BI e supply chain.
+
+No dia a dia lido com movimentação de mercadorias, inventário e conferência entre o físico e o sistema. Uso este GitHub para guardar projetos de estudo que partem desses problemas.
+
+Estou em busca de vagas de estágio ou júnior em Dados, Banco de Dados, BI ou Supply Chain.
 
 ## Tecnologias
 
-- SQL e MySQL
-- Excel
-- Git
-- Power BI (em desenvolvimento)
+| Uso | Ferramentas |
+|---|---|
+| Banco de dados | SQL, MySQL |
+| Planilhas e análise | Excel |
+| Versionamento | Git, GitHub |
+| Em desenvolvimento | Power BI |
 
-## Projeto em destaque
+## Projetos
 
-**[controle-estoque-sql](https://github.com/mcabral15/controle-estoque-sql)**
-Banco de dados em MySQL de uma loja fictícia de chás. O saldo é calculado a partir das movimentações, e as consultas mostram reposição, perdas, divergência entre contagem física e sistema, possível inversão de produtos e produtos parados.
+| Projeto | Descrição | Tecnologias |
+|---|---|---|
+| [controle-estoque-sql](https://github.com/mcabral15/controle-estoque-sql) | Controle de estoque de uma loja fictícia com saldo calculado pelas movimentações. Consultas de reposição, perdas, divergência de inventário, possível inversão de produtos e produtos parados. | MySQL, SQL |
 
 ## Contato
 
-miguelcfrancelino@gmail.com
+E-mail: [miguelcfrancelino@gmail.com](mailto:miguelcfrancelino@gmail.com)
