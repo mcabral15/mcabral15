@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Miguel Cabral Francelino - Dados, Banco de Dados, BI e Supply Chain">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f1c2e"/>
+      <stop offset="1" stop-color="#16324a"/>
+    </linearGradient>
+    <pattern id="grade" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="320" fill="url(#fundo)"/>
+  <rect width="1280" height="320" fill="url(#grade)"/>
+
+  <!-- barras de estoque -->
+  <g transform="translate(860 250)" fill="#2bb3a3">
+    <rect x="0"   y="-70"  width="34" height="70"  rx="3" fill-opacity="0.35"/>
+    <rect x="50"  y="-110" width="34" height="110" rx="3" fill-opacity="0.45"/>
+    <rect x="100" y="-85"  width="34" height="85"  rx="3" fill-opacity="0.35"/>
+    <rect x="150" y="-150" width="34" height="150" rx="3" fill-opacity="0.55"/>
+    <rect x="200" y="-120" width="34" height="120" rx="3" fill-opacity="0.45"/>
+    <rect x="250" y="-175" width="34" height="175" rx="3" fill-opacity="0.65"/>
+    <rect x="300" y="-140" width="34" height="140" rx="3" fill-opacity="0.5"/>
+  </g>
+  <!-- linha de estoque mínimo -->
+  <line x1="840" y1="160" x2="1210" y2="160" stroke="#f2b84b" stroke-width="2" stroke-dasharray="8 6" stroke-opacity="0.8"/>
+  <text x="1210" y="150" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#f2b84b" fill-opacity="0.85">estoque mínimo</text>
+  <line x1="840" y1="250" x2="1210" y2="250" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1"/>
+
+  <!-- texto -->
+  <rect x="80" y="92" width="6" height="128" rx="3" fill="#2bb3a3"/>
+  <text x="108" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="46" font-weight="600" fill="#ffffff">Miguel Cabral Francelino</text>
+  <text x="108" y="182" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#cfe3ef">Dados  ·  Banco de Dados  ·  BI  ·  Supply Chain</text>
+  <text x="108" y="216" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#8fb0c4">Estudante de Análise e Desenvolvimento de Sistemas · USCS</text>
+</svg>
