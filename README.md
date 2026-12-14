@@ -2,9 +2,9 @@
 
 ## Sobre mim
 
-Sou estudante de Análise e Desenvolvimento de Sistemas na USCS, com conclusão prevista para 2027. Trabalho no estoque de uma boutique da Nespresso (Grupo Nestlé), onde comecei como Jovem Aprendiz, e quero seguir na área de dados, com foco em banco de dados, BI e supply chain.
+Sou estudante de Análise e Desenvolvimento de Sistemas na USCS, com conclusão prevista para 2027. Cuido do estoque de uma boutique da Nespresso (Grupo Nestlé) e quero seguir na área de dados, com foco em banco de dados, BI e supply chain.
 
-No dia a dia lido com movimentação de mercadorias, inventário e conferência entre o físico e o sistema. Uso este GitHub para guardar projetos de estudo que partem desses problemas.
+No dia a dia trabalho com o sistema de gestão de estoque da empresa: lanço entradas e saídas, confiro pedidos com erro ou duplicados, faço inventário e investigo divergências entre o físico e o sistema até achar a causa. Também acompanho relatórios de vendas e cancelamentos no Power BI. Uso este GitHub para guardar projetos de estudo que partem desses problemas.
 
 Estou em busca de vaga júnior como Analista de Dados ou Analista de Supply Chain.
 
